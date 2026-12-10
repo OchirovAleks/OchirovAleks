@@ -1,34 +1,46 @@
-Aleksandr Ochirov
+# Aleksandr Ochirov
 
-QA Automation Engineer
-New York Metropolitan Area
+QA Automation Engineer · New York Metropolitan Area
 
-I work with web application testing, API testing, and test automation using JavaScript, TypeScript, Playwright, Cypress, Jest, Supertest, Postman, and GitHub Actions.
+I test web applications, investigate failures, and build automated checks using JavaScript, TypeScript, Playwright, Cypress, Jest, and Supertest.
 
-My background also includes full-stack development with Node.js, Express, React, PostgreSQL, and Prisma, which helps me understand application architecture, backend behavior, and testability.
+I also build personal projects to understand the systems behind the tests: a full-stack Task Manager and a two-node Linux lab. These give me practice with application development, service configuration, monitoring, and troubleshooting.
 
-Tech Stack
+## Skills
 
-Test Automation: Playwright • Cypress • Jest • Supertest
-API Testing: REST APIs • Postman • Supertest
-Languages: JavaScript • TypeScript • SQL • HTML/CSS
-Development: Node.js • Express • React • PostgreSQL • Prisma
-Tools: Git • GitHub • GitHub Actions • CI/CD
+- **Test automation:** Playwright, Cypress, Jest, Supertest, Postman
+- **Development:** JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, Prisma
+- **Tools:** Git, GitHub Actions, Docker
+- **Infrastructure practice:** Ubuntu, Bash/Python, systemd, Ansible, K3s/Kubernetes, Prometheus, Grafana
 
-Featured Project
+My Linux and Kubernetes experience is currently lab-based.
 
-Task Manager
+## Projects
 
-Full-stack task management application built with React, Node.js, Express, PostgreSQL, and Prisma, with a focus on backend architecture, automated testing, and CI/CD.
+### Linux Systems & Reliability Lab
 
-Key features:
+A personal lab running on two Ubuntu VMs through Multipass. It started with a systemd-managed HTTP service and grew to include fleet checks, monitoring, and a small Kubernetes cluster.
 
-* RESTful API for projects and tasks
-* PostgreSQL relational database schema with Prisma ORM
-* JWT authentication and user-scoped data access
-* API integration tests with Jest and Supertest
-* End-to-end tests with Playwright
-* GitHub Actions CI pipeline
+- Dedicated service accounts, file permissions, restart policies, and scheduled health checks
+- Ansible provisioning and a Python fleet operations CLI
+- Prometheus metrics, alert rules, and Grafana dashboards
+- Controlled Kubernetes failure exercises
+- Lab notes covering clock synchronization, service reachability, permissions, and recovery checks
+
+[Repository](https://github.com/OchirovAleks/linux-systems-reliability-lab) · [Lab notes](https://github.com/OchirovAleks/linux-systems-reliability-lab/blob/main/docs/lab-notes.md)
+
+### Task Manager
+
+A full-stack application for managing projects and tasks, built with React, Node.js, Express, PostgreSQL, and Prisma.
+
+- JWT authentication and user-scoped access
+- REST APIs and database migrations
+- API integration tests with Jest and Supertest
+- End-to-end tests with Playwright
+- GitHub Actions for backend tests and frontend build checks
+- Frontend hosted on Vercel; backend API and database on Render
+
+[Repository](https://github.com/OchirovAleks/task-manager) · [Live application](https://task-manager-gamma-five-66.vercel.app/)
 * Frontend deployed on Vercel
 * Backend and database deployed on Render
 
