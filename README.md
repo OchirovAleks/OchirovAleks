@@ -1,8 +1,8 @@
 # Aleksandr Ochirov
 
-QA Automation Engineer · New York Metropolitan Area
+QA Automation & Systems Operations · New York Metropolitan Area
+Transitioning into Data Center Operations & Infrastructure. I combine a background in automated testing and failure investigation with hands-on Linux, monitoring, and Kubernetes lab work.
 
-I test web applications, investigate failures, and build automated checks using JavaScript, TypeScript, Playwright, Cypress, Jest, and Supertest.
 
 I also build personal projects to understand the systems behind the tests: a full-stack Task Manager and a two-node Linux lab. These give me practice with application development, service configuration, monitoring, and troubleshooting.
 
